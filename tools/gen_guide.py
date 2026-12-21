@@ -1633,7 +1633,7 @@ def _routes_sections(bus):
     city = [x for x in (bus.get("city") or []) if isinstance(x, dict)]
     if city:
         secs.append(("부안 농어촌버스 노선",
-                     "부안군 대중교통정보(buan-pti.kr, 2026-12-13) 노선정보 기준입니다. 첫차·막차는 기점 출발 시각이며, 국토교통부 TAGO에 부안군 정류장·실시간 도착 자료가 없어 실시간 도착은 부안군 대중교통정보에서 확인하세요.",
+                     "부안군 대중교통정보(buan-pti.kr, 2026-12-13) 노선정보 기준입니다. 첫차·막차는 기점 출발 시각이며, 국토교통부 TAGO에 부안군 정류장 자료는 등록되어 있지만 도착 예정 정보(BIS)는 제공되지 않아 버스 위치(GPS) 기준 도착 순서만 보여드립니다. 도착 시각은 부안군 대중교통정보에서 확인하세요.",
                      _table(["노선", "기점·종점", "첫차", "막차", "구분"],
                             [[c.get("no"), c.get("dest"), c.get("first"), c.get("last"), c.get("note")] for c in city])))
     tr = [x for x in (bus.get("term_routes") or []) if isinstance(x, dict)]
