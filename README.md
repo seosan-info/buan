@@ -2,7 +2,7 @@
 
 ## 배포·정비 (2026-12-21)
 
-- GitHub `seosan-info/buan` 공개 저장소 개통 · GitHub Pages(`main /`) 활성화 · `https://seosan-info.github.io/buan/`
+- GitHub `seosan-info/buan` 공개 저장소 개통 · GitHub Pages(`main /`) 활성화 · `https://today-local.com/buan/`
 - `index.html` 인라인 DATA 를 `data/*.json` 으로 외부화(2MB 이하 경량화), `tools/gen_guide.py` 가 `data/*.json` 을 읽도록 패치
 - 지도: Leaflet/OSM 제거 → NAVER Maps API v3(`ncpKeyId=rsoqu5pd31`), `naverBusUrl` 모바일(`m.map.naver.com/bus/search`)·PC 분기
 - 9번째 탭 `🎁 무료퀴즈`(free-quiz 링크)로 통일, 2026-12-21 기준 만료 할인·종료 축제 정리·신규 할인 반영
@@ -10,7 +10,7 @@
 
 전북특별자치도 부안군의 생활 정보를 한 장에 모은 정적 사이트입니다. 2026-12-13 로컬 구축 뒤 2026-12-21 GitHub 저장소 개통·Pages 배포·정비를 마쳤습니다.
 
-- 주소: `https://seosan-info.github.io/buan/`
+- 주소: `https://today-local.com/buan/`
 - 기준 템플릿: 최신 표준(대전 대덕구 2026-12-13 판) 구조 그대로 + 부안 데이터 전면 교체
 - 기준점: 부안군청(부안읍 당산로 91) `35.73165599, 126.73301133` — 나들이·축제 거리 계산과 위치 기본값
 - 탭 9개: 🏥 병의원·약국 / 🛒 마트·편의 / 💪 운동·체육 / 🛝 놀이터·키즈 / 🚗 나들이 /
@@ -48,7 +48,7 @@
 - 읍·면 필터(`.townrow`): 둥근 필(`border-radius:999px`)·가로 1줄 스크롤(`flex-wrap:nowrap; overflow-x:auto`),
   **건수 많은 읍면 우선**(부안읍 187 · 변산면 80 · 진서면 27 · 줄포면 24 …), 켜진 칩을 다시 누르면 전체
 - `sw.js`·`manifest.webmanifest` 로 홈 화면 추가 지원, `?notrack=1`·`navigator.webdriver` 조회수 제외
-- 상단 `🏠 전북 통합생활정보` 버튼은 현재 창에서 `https://seosan-info.github.io/jeonbuk/` 로 이동
+- 상단 `🏠 전북 통합생활정보` 버튼은 현재 창에서 `https://today-local.com/jeonbuk/` 로 이동
 - `/guide/` 23쪽(주제 9 + 읍·면 13 + 목차)과 `sitemap.xml`(24 URL) 포함
 - 푸터 제보 알약(지역 프리필 `부안군`), 쿠팡파트너스 대가성 문구(핫딜 탭에서는 푸터 숨김)
 
